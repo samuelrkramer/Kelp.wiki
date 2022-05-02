@@ -1,0 +1,1 @@
+![DB Schema](https://github.com/samuelrkramer/Kelp/raw/master/dbschema.jpeg)
