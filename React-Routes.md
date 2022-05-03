@@ -11,7 +11,7 @@
 ## `/newBusiness` - Create business form
 * Inputs for all fields (title, description, address, city, state, zipCode, lat, lng)
 
-## `/editBusiness` - Edit business form (restricted to owner)
+## `/editBusiness:businessId` - Edit business form (restricted to owner)
 * Re-use create form, pre-populated with existing info
 * Button to delete business (with confirmation)
 
@@ -31,12 +31,12 @@
 * Text area for review (answer)
 * Edit button (restricted to author) _(not yet planned)_
 
-## `/editReview` - Edit review form (restricted to author)
+## `/editReview/:reviewId` - Edit review form (restricted to author)
 ### CRUD not required on Reviews (yet), not yet planned
 * Re-use create form, pre-populated with existing info
 * Button to delete (with confirmation)
 
-## `/businesses` - 
+## `/businesses` - List of businesses
 ### Not on Yelp, not yet planned
 * List all businesses?
   * Sort by distance? Rating?
