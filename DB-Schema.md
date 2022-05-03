@@ -1,5 +1,6 @@
 # Diagram
 ![DB Schema](https://github.com/samuelrkramer/Kelp/raw/master/dbschema.jpeg)
+### ^ Out of date compared to code below ^
 
 ## Code
 For use at https://dbdiagram.io/
@@ -36,6 +37,7 @@ Table reviews {
   businessId int [ref: > businesses.id]
   rating int
   answer text
+  imgUrl varchar(255)
   created_at timestamp
   updatedAt timestamp
 }
