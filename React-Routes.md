@@ -1,12 +1,12 @@
 ## `/` - Home page
 * Mainly features a search bar for businesses
 * Attractive splash page (hopefully)
-* List of recent businesses at the bottom?
-* List of recent reviews at the bottom?
+  List of recent businesses at the bottom?
+  List of recent reviews at the bottom?
 
 ## `/search` - Search results
 * Lists businesses matching the description
-> * Sorted by distance? Rating?
+  * Sorted by distance? Rating?
 
 ## `/newBusiness` - Create business form
 * Inputs for all fields (title, description, address, city, state, zipCode, lat, lng)
@@ -17,7 +17,7 @@
 
 ## `/businesses/:businessId` - Individual business page
 * Shows details of business
-> * Edit button _(restricted to owner)_
+  * Edit button _(restricted to owner)_
 * Cumulative rating(, likes?)
 * Button to write review
 * Button to like(?)
@@ -38,5 +38,5 @@
 ## `/businesses` - 
 ###Not on Yelp, not yet planned
 * List all businesses?
-> * Sort by distance? Rating?
-> * Best of each category? Needs categories
+  * Sort by distance? Rating?
+  * Best of each category? Needs categories
