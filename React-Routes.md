@@ -11,13 +11,13 @@
 ## `/newBusiness` - Create business form
 * Inputs for all fields (title, description, address, city, state, zipCode, lat, lng)
 
-## `/editBusiness` - Edit business form _(restricted to owner)_
+## `/editBusiness` - Edit business form (restricted to owner)
 * Re-use create form, pre-populated with existing info
 * Button to delete business (with confirmation)
 
 ## `/businesses/:businessId` - Individual business page
 * Shows details of business
-  * Edit button _(restricted to owner)_
+  * Edit button (restricted to owner)
 * Cumulative rating(, likes?)
 * Button to write review
 * Button to like(?)
@@ -29,14 +29,15 @@
 * Title of business
 * Rating selector
 * Text area for review (answer)
-* Edit button _(restricted to author)_
+* Edit button (restricted to author) _(not yet planned)_
 
-## `/editReview` - Edit review form _(restricted to author)_
+## `/editReview` - Edit review form (restricted to author)
+### CRUD not required on Reviews (yet), not yet planned
 * Re-use create form, pre-populated with existing info
 * Button to delete (with confirmation)
 
 ## `/businesses` - 
-###Not on Yelp, not yet planned
+### Not on Yelp, not yet planned
 * List all businesses?
   * Sort by distance? Rating?
   * Best of each category? Needs categories
