@@ -11,7 +11,7 @@ Table users {
   username varchar(30)
   email varchar(255)
   hashedPassword varchar(60)
-  created_at timestamp
+  createdAt timestamp
   updatedAt timestamp
 }
 
@@ -27,7 +27,7 @@ Table businesses {
   zipCode varchar(5)
   lat decimal(10,7)
   lng decimal(10,7)
-  created_at timestamp
+  createdAt timestamp
   updatedAt timestamp
  }
 
@@ -38,7 +38,7 @@ Table reviews {
   rating int
   answer text
   imgUrl varchar(255)
-  created_at timestamp
+  createdAt timestamp
   updatedAt timestamp
 }
 ```
